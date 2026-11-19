@@ -26,6 +26,7 @@ export const EnderecoModel = {
     return { id_endereco: id, ...dados };
   },
 
+  
   async deletar(id) {
     await db.query('DELETE FROM endereco WHERE id_endereco = ?', [id]);
     return true;

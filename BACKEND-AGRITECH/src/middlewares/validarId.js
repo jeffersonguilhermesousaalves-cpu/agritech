@@ -4,6 +4,7 @@ export const validarId = (req, res, next) => {
     req.params.id_usuario ||
     req.params.id_produto ||
     req.params.id_venda ||
+    req.params.id_carrinho ||
     req.params.id_item;
 
   if (id !== undefined && (!Number.isInteger(Number(id)) || Number(id) <= 0)) {

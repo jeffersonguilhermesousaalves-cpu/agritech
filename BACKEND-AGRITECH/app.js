@@ -12,6 +12,7 @@ import carrinhoRoute from './src/routes/carrinhoRoute.js';
 import vendaRoute from './src/routes/vendaRoute.js';
 import enderecoRoute from './src/routes/enderecoRoute.js';
 import notaFiscalRoute from './src/routes/notaFiscalRoute.js';
+import itemCarrinhoRoute from './src/routes/itemCarrinhoRoute.js';
 
 // Importação do middleware global de erros
 import { tratarErro } from './src/middlewares/tratarErro.js';
@@ -31,6 +32,7 @@ app.use('/carrinho', carrinhoRoute);
 app.use('/vendas', vendaRoute);
 app.use('/enderecos', enderecoRoute);
 app.use('/notas-fiscais', notaFiscalRoute);
+app.use('/itens-carrinho', itemCarrinhoRoute);
 
 const PORT = process.env.PORT || 3000;
 

@@ -36,3 +36,4 @@ export const CategoriaModel = {
     return true;
   }
 };
+
